@@ -4,6 +4,9 @@
 
 **技术组成：HTML5 + CSS3 + 原生 JavaScript，零框架、零依赖、零构建。**
 
+- 线上地址：<https://minecraft86837.github.io/PoetryYouth/>
+- 源码仓库：<https://github.com/Minecraft86837/PoetryYouth>
+
 ---
 
 ## 一、怎么打开
