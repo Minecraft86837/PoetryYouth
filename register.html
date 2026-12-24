@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用户注册 · 青年诗词网</title>
+  <meta name="description" content="青年诗词网用户注册页，演示必填校验、密码一致性校验与邮箱格式校验。">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body data-page="register">
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="seal" aria-hidden="true">诗</span>
+        <span>青年诗词网</span>
+      </a>
+      <button class="nav-toggle" type="button" id="nav-toggle"
+              aria-label="展开导航" aria-expanded="false" aria-controls="site-nav">☰</button>
+      <nav class="nav" id="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="tangshi.html">唐诗</a>
+        <a href="songci.html">宋词</a>
+        <a href="yuanqu.html">元曲</a>
+        <a href="shiren.html">诗人</a>
+        <a href="login.html">登录</a>
+        <a href="register.html" aria-current="page">注册</a>
+      </nav>
+      <button class="theme-toggle" type="button" id="theme-toggle"
+              aria-label="切换深浅色主题" title="切换深浅色主题">☾</button>
+    </div>
+  </header>
+
+  <main class="form-page">
+    <section class="form-card wide" aria-labelledby="reg-title">
+      <div class="form-head">
+        <h1 id="reg-title">用户注册</h1>
+        <p>带 <span class="req">*</span> 的为必填项</p>
+      </div>
+
+      <p class="demo-note">
+        <strong>说明：</strong>本站为纯静态站点，没有后端与数据库。提交后只会显示一条演示提示，
+        不会真正创建账号，填写的内容也不会离开你的浏览器。头像仅在本地预览，不会上传。
+      </p>
+
+      <form id="register-form" novalidate>
+        <p class="form-msg" id="register-msg" role="status" aria-live="polite"></p>
+
+        <div class="field">
+          <label for="reg-avatar">头像</label>
+          <input id="reg-avatar" type="file" name="avatar" accept="image/*">
+          <span class="field-hint">选择后可在下方预览，仅本地显示，不会上传。</span>
+          <img id="avatar-preview" alt="" hidden
+               style="width:72px;height:72px;object-fit:cover;border-radius:50%;margin-top:10px;border:1px solid var(--line)">
+        </div>
+
+        <div class="field">
+          <label for="reg-user">用户名<span class="req" aria-hidden="true">*</span></label>
+          <input id="reg-user" type="text" name="username" autocomplete="username"
+                 placeholder="2 至 16 个字符" required>
+        </div>
+
+        <div class="field">
+          <label for="reg-pass">密码<span class="req" aria-hidden="true">*</span></label>
+          <input id="reg-pass" type="password" name="password" autocomplete="new-password"
+                 placeholder="至少 6 位" required>
+          <span class="field-hint">建议混合字母与数字，本例只做长度校验。</span>
+        </div>
+
+        <div class="field">
+          <label for="reg-pass2">确认密码<span class="req" aria-hidden="true">*</span></label>
+          <input id="reg-pass2" type="password" name="confirm" autocomplete="new-password"
+                 placeholder="请再次输入密码" required>
+        </div>
+
+        <div class="field">
+          <label for="reg-birth">出生日期</label>
+          <input id="reg-birth" type="date" name="birthday">
+          <span class="field-hint">可选，仅用于演示 date 类型控件。</span>
+        </div>
+
+        <div class="field">
+          <span class="field-label" style="display:block;margin-bottom:7px;font-size:14px;color:var(--ink-soft)">性别</span>
+          <div class="radio-row" role="radiogroup" aria-label="性别">
+            <label><input type="radio" name="gender" value="male"> 男</label>
+            <label><input type="radio" name="gender" value="female"> 女</label>
+            <label><input type="radio" name="gender" value="secret" checked> 保密</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="reg-mail">个人邮箱<span class="req" aria-hidden="true">*</span></label>
+          <input id="reg-mail" type="email" name="email" autocomplete="email"
+                 placeholder="name@example.com" required>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">注册</button>
+          <button class="btn ghost" type="reset">重置</button>
+        </div>
+      </form>
+
+      <p class="form-foot">
+        已有账号？<a href="login.html">返回登录</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="col">
+        <p><strong>青年诗词网</strong>　唐诗 · 宋词 · 元曲</p>
+        <p>纯静态站点，无后端与数据库。</p>
+      </div>
+      <nav class="links" aria-label="页脚导航">
+        <a href="index.html">首页</a>
+        <a href="login.html">登录</a>
+        <a href="shiren.html">诗人</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="data/poems.js"></script>
+  <script src="js/modules/storage.js"></script>
+  <script src="js/modules/ui.js"></script>
+  <script src="js/modules/theme.js"></script>
+  <script src="js/modules/carousel.js"></script>
+  <script src="js/modules/render.js"></script>
+  <script src="js/modules/search.js"></script>
+  <script src="js/modules/comments.js"></script>
+  <script src="js/modules/auth.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

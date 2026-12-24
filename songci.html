@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>宋词 · 青年诗词网</title>
+  <meta name="description" content="宋词选读：水调歌头、念奴娇、声声慢、雨霖铃等六首，附作者小传与读后留言。">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body data-page="genre" data-genre="songci">
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="seal" aria-hidden="true">诗</span>
+        <span>青年诗词网</span>
+      </a>
+      <button class="nav-toggle" type="button" id="nav-toggle"
+              aria-label="展开导航" aria-expanded="false" aria-controls="site-nav">☰</button>
+      <nav class="nav" id="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="tangshi.html">唐诗</a>
+        <a href="songci.html" aria-current="page">宋词</a>
+        <a href="yuanqu.html">元曲</a>
+        <a href="shiren.html">诗人</a>
+        <a href="login.html">登录</a>
+        <a href="register.html">注册</a>
+      </nav>
+      <button class="theme-toggle" type="button" id="theme-toggle"
+              aria-label="切换深浅色主题" title="切换深浅色主题">☾</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="genre-hero">
+      <div class="ink-scene" aria-hidden="true">
+        <span class="range far"></span>
+        <span class="range mid"></span>
+      </div>
+      <div class="wrap">
+        <p class="dynasty">卷 二 · 宋</p>
+        <h1>宋词</h1>
+        <p class="desc">句子长短不齐，依词牌而填。婉约者写离愁别绪，豪放者寄家国之思，宋词是中国抒情传统里最精致的一段。</p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="section" aria-labelledby="list-title">
+        <div class="section-head">
+          <span class="mark" aria-hidden="true">录</span>
+          <h2 id="list-title">收录作品</h2>
+          <span class="sub" id="list-count"></span>
+        </div>
+
+        <div class="filter-bar" id="filter-bar" role="group" aria-label="按作者筛选"></div>
+        <div class="poem-grid" id="poem-grid"></div>
+      </section>
+
+      <section class="section" aria-labelledby="comment-title">
+        <div class="section-head">
+          <span class="mark" aria-hidden="true">谈</span>
+          <h2 id="comment-title">读后留言</h2>
+          <span class="sub">本页留言与首页、其他体裁页互不相通</span>
+        </div>
+        <div class="comment-panel" data-comment-root></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="col">
+        <p><strong>青年诗词网</strong>　唐诗 · 宋词 · 元曲</p>
+        <p>纯静态站点，无后端与数据库；文字内容用于课程学习与展示。</p>
+      </div>
+      <nav class="links" aria-label="页脚导航">
+        <a href="index.html">首页</a>
+        <a href="tangshi.html">唐诗</a>
+        <a href="yuanqu.html">元曲</a>
+        <a href="shiren.html">诗人</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="data/poems.js"></script>
+  <script src="js/modules/storage.js"></script>
+  <script src="js/modules/ui.js"></script>
+  <script src="js/modules/theme.js"></script>
+  <script src="js/modules/carousel.js"></script>
+  <script src="js/modules/render.js"></script>
+  <script src="js/modules/search.js"></script>
+  <script src="js/modules/comments.js"></script>
+  <script src="js/modules/auth.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

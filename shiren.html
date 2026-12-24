@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>诗人名鉴 · 青年诗词网</title>
+  <meta name="description" content="按朝代浏览唐诗、宋词、元曲的代表作者，读其诗亦当知其人。">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body data-page="poets">
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="seal" aria-hidden="true">诗</span>
+        <span>青年诗词网</span>
+      </a>
+      <button class="nav-toggle" type="button" id="nav-toggle"
+              aria-label="展开导航" aria-expanded="false" aria-controls="site-nav">☰</button>
+      <nav class="nav" id="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="tangshi.html">唐诗</a>
+        <a href="songci.html">宋词</a>
+        <a href="yuanqu.html">元曲</a>
+        <a href="shiren.html" aria-current="page">诗人</a>
+        <a href="login.html">登录</a>
+        <a href="register.html">注册</a>
+      </nav>
+      <button class="theme-toggle" type="button" id="theme-toggle"
+              aria-label="切换深浅色主题" title="切换深浅色主题">☾</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="genre-hero">
+      <div class="ink-scene" aria-hidden="true">
+        <span class="range far"></span>
+        <span class="range mid"></span>
+      </div>
+      <div class="wrap">
+        <p class="dynasty">卷 四 · 人</p>
+        <h1>诗人名鉴</h1>
+        <p class="desc">读其诗，亦当知其人。以下按朝代列出本站收录作品的作者，姓名后的数字是本站收录的篇数。</p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <!-- 诗人卡片按朝代分组，由 js/modules/render.js 生成 -->
+      <section class="section" id="poet-sections" aria-label="诗人列表"></section>
+
+      <section class="section" aria-labelledby="comment-title">
+        <div class="section-head">
+          <span class="mark" aria-hidden="true">谈</span>
+          <h2 id="comment-title">读后留言</h2>
+          <span class="sub">本页留言与其他页面互不相通</span>
+        </div>
+        <div class="comment-panel" data-comment-root></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="col">
+        <p><strong>青年诗词网</strong>　唐诗 · 宋词 · 元曲</p>
+        <p>纯静态站点，无后端与数据库；文字内容用于课程学习与展示。</p>
+      </div>
+      <nav class="links" aria-label="页脚导航">
+        <a href="index.html">首页</a>
+        <a href="tangshi.html">唐诗</a>
+        <a href="songci.html">宋词</a>
+        <a href="yuanqu.html">元曲</a>
+        <a href="login.html">登录</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="data/poems.js"></script>
+  <script src="js/modules/storage.js"></script>
+  <script src="js/modules/ui.js"></script>
+  <script src="js/modules/theme.js"></script>
+  <script src="js/modules/carousel.js"></script>
+  <script src="js/modules/render.js"></script>
+  <script src="js/modules/search.js"></script>
+  <script src="js/modules/comments.js"></script>
+  <script src="js/modules/auth.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

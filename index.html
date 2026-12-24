@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>青年诗词网 · 唐诗宋词元曲</title>
+  <meta name="description" content="青年诗词网，一个集中呈现唐诗、宋词、元曲与诗人群像的中文诗词站点，支持站内检索、点赞收藏与读后留言。">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body data-page="home">
+
+  <!-- 页头：全站共用，每个页面结构一致，只改 aria-current 的位置 -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="seal" aria-hidden="true">诗</span>
+        <span>青年诗词网</span>
+      </a>
+
+      <button class="nav-toggle" type="button" id="nav-toggle"
+              aria-label="展开导航" aria-expanded="false" aria-controls="site-nav">☰</button>
+
+      <nav class="nav" id="site-nav" aria-label="主导航">
+        <a href="index.html" aria-current="page">首页</a>
+        <a href="tangshi.html">唐诗</a>
+        <a href="songci.html">宋词</a>
+        <a href="yuanqu.html">元曲</a>
+        <a href="shiren.html">诗人</a>
+        <a href="login.html">登录</a>
+        <a href="register.html">注册</a>
+      </nav>
+
+      <button class="theme-toggle" type="button" id="theme-toggle"
+              aria-label="切换深浅色主题" title="切换深浅色主题">☾</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 轮播区：幻灯内容由 js/modules/carousel.js 依据 data/poems.js 的 SLIDES 生成 -->
+    <section class="hero" id="hero" aria-roledescription="轮播" aria-label="体裁导览">
+      <div id="hero-track"></div>
+
+      <!--
+        山水背景：三层远山叠在一起，由 CSS 用 clip-path 画，不用任何图片。
+        放在幻灯之后、文案之前，切换幻灯时山不动，更像"背景"而不是"插画"。
+      -->
+      <div class="ink-scene" aria-hidden="true">
+        <span class="range far"></span>
+        <span class="range mid"></span>
+        <span class="range near"></span>
+      </div>
+
+      <button class="hero-arrow prev" type="button" id="hero-prev" aria-label="上一张">‹</button>
+      <button class="hero-arrow next" type="button" id="hero-next" aria-label="下一张">›</button>
+      <div class="dots" id="hero-dots" role="tablist" aria-label="选择幻灯"></div>
+    </section>
+
+    <div class="wrap">
+      <!-- 搜索：从本地数据中按诗名、作者、诗句查找 -->
+      <section class="search-panel" aria-labelledby="search-title">
+        <h2 class="sr-only" id="search-title">站内检索</h2>
+        <form class="search-form" id="search-form" role="search">
+          <label class="sr-only" for="search-input">搜索诗词</label>
+          <input id="search-input" type="search" name="q" autocomplete="off"
+                 placeholder="输入诗名、作者或诗句，例如：明月">
+          <label class="sr-only" for="search-genre">体裁</label>
+          <select id="search-genre" name="genre">
+            <option value="all">全部体裁</option>
+            <option value="tangshi">唐诗</option>
+            <option value="songci">宋词</option>
+            <option value="yuanqu">元曲</option>
+          </select>
+          <button class="btn" type="submit">检索</button>
+        </form>
+
+        <div class="search-result" id="search-result" aria-live="polite">
+          <p class="hint">试试搜索「李白」「明月」「秋思」，或按体裁筛选。</p>
+        </div>
+      </section>
+
+      <!-- 影像：本地 MP4，用原生控件；preload="metadata" 只先取头部信息，不预先下载整段 -->
+      <section class="section" aria-labelledby="video-title">
+        <div class="section-head">
+          <span class="mark" aria-hidden="true">壹</span>
+          <h2 id="video-title">诗词影像</h2>
+          <span class="sub">《黄鹤楼》· 视听版</span>
+        </div>
+
+        <!--
+          视频文件本身不在仓库里，路径留给外部生成的成片。
+          约定文件名 videos/poem-film.mp4；文件没放进来时，
+          main.js 会把播放器换成下方的占位说明，避免出现一个空白播放框。
+        -->
+        <figure class="video-block">
+          <video id="poem-video" controls preload="metadata" playsinline
+                 poster="images/poster-poem.jpg">
+            <source src="videos/poem-film.mp4" type="video/mp4">
+            你的浏览器不支持 video 标签，可以
+            <a href="videos/poem-film.mp4">直接下载这段视频</a>。
+          </video>
+
+          <div class="video-fallback" id="video-fallback" hidden>
+            <p class="vf-title">视频待接入</p>
+            <p class="vf-text">
+              把成片放到 <code>videos/poem-film.mp4</code>，刷新本页即可播放。
+              <!-- 如果想换成别的文件名，同时改上面 source 的 src 和这里的两处路径 -->
+            </p>
+          </div>
+
+          <figcaption>画面与音频都是本地文件，不依赖任何外部视频服务。</figcaption>
+        </figure>
+      </section>
+
+      <!-- 精选：从全部作品中随机抽取，由 render.js 计算 -->
+      <section class="section" aria-labelledby="featured-title">
+        <div class="section-head">
+          <span class="mark" aria-hidden="true">贰</span>
+          <h2 id="featured-title">精选推荐</h2>
+          <span class="sub">每次随机抽取，三个体裁各至少一首</span>
+        </div>
+
+        <div class="poem-grid" id="featured-grid"></div>
+
+        <p style="margin-top:22px;text-align:center">
+          <button class="btn ghost" type="button" id="shuffle-featured">换一批看看</button>
+        </p>
+      </section>
+
+      <!-- 评论区：首页一份，各内容页各一份，互不相通 -->
+      <section class="section" id="comments" aria-labelledby="comment-title">
+        <div class="section-head">
+          <span class="mark" aria-hidden="true">叁</span>
+          <h2 id="comment-title">诗词交流区</h2>
+          <span class="sub">留言仅保存在本机浏览器中</span>
+        </div>
+        <div class="comment-panel" data-comment-root></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- 页脚：全站共用 -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="col">
+        <p><strong>青年诗词网</strong>　唐诗 · 宋词 · 元曲</p>
+        <p>纯静态站点，无后端与数据库；文字内容用于课程学习与展示。</p>
+      </div>
+      <nav class="links" aria-label="页脚导航">
+        <a href="tangshi.html">唐诗</a>
+        <a href="songci.html">宋词</a>
+        <a href="yuanqu.html">元曲</a>
+        <a href="shiren.html">诗人</a>
+        <a href="login.html">登录</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- 脚本顺序加载：不用 type="module"，因为 file:// 下模块会被 CORS 拦截 -->
+  <script src="data/poems.js"></script>
+  <script src="js/modules/storage.js"></script>
+  <script src="js/modules/ui.js"></script>
+  <script src="js/modules/theme.js"></script>
+  <script src="js/modules/carousel.js"></script>
+  <script src="js/modules/render.js"></script>
+  <script src="js/modules/search.js"></script>
+  <script src="js/modules/comments.js"></script>
+  <script src="js/modules/auth.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
