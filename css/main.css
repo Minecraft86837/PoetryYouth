@@ -1319,6 +1319,14 @@ body[data-page="poets"] { --hero-image: url("../images/hero-poets.jpg"); }
   line-height: 2;
 }
 
+/* 版权行：比上面的说明文字再弱一档，存在感低但不能省 */
+.site-footer .copyright {
+  margin-top: 8px;
+  font-size: 11.5px;
+  letter-spacing: .03em;
+  opacity: .85;
+}
+
 .site-footer .links {
   display: flex;
   gap: 16px;
