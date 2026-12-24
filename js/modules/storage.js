@@ -1,5 +1,6 @@
 /**
  * storage.js —— localStorage 的统一封装
+ * © 2026 Minecraft86837 · GPL-3.0 License
  *
  * 不直接调用 localStorage 的原因有三条：
  *   1. localStorage 只能存字符串，存对象要先 JSON.stringify、读出来要 JSON.parse，

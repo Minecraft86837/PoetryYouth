@@ -1,5 +1,6 @@
 /**
  * auth.js —— 登录页与注册页的前端校验
+ * © 2026 Minecraft86837 · GPL-3.0 License
  *
  * 必须说清楚：这里没有后端。
  * 表单提交事件被 preventDefault 拦下，数据不会发往任何地方，

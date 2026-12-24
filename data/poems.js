@@ -1,5 +1,6 @@
 /**
  * poems.js —— 诗词数据层
+ * © 2026 Minecraft86837 · GPL-3.0 License
  *
  * 为什么是 .js 而不是 .json？
  * 因为本网站是纯静态站点，很多人会直接双击 HTML 用 file:// 协议打开。

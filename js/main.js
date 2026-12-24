@@ -1,5 +1,6 @@
 /**
  * main.js —— 入口
+ * © 2026 Minecraft86837 · GPL-3.0 License
  *
  * 七个页面共用同一套脚本，靠 <body data-page="..."> 决定这一页该初始化哪些功能。
  * 这样做的好处：
