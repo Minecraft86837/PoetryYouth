@@ -192,35 +192,20 @@ ES Module 在 `file://` 下同样会被 CORS 拦（模块脚本要走跨源检�
 
 ## 九、许可证
 
-本项目采用 **GNU General Public License v3.0（GPL-3.0）**，全文见 [LICENSE](LICENSE)。
+本项目采用 **MIT 许可证**，全文见 [LICENSE](LICENSE)。
 
 ```
-Copyright (C) 2026 Minecraft86837
-
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program.  If not, see <https://www.gnu.org/licenses/>.
+Copyright (c) 2026 Minecraft86837
 ```
 
-**用白话讲，这比 MIT 严格得多：**
+**这意味着什么，用白话讲：**
 
-- 你可以用、改、发布，但**改完之后如果要发布，必须也用 GPL-3.0 开源**，不能偷偷改成闭源
-- 可以收费发布，但拿到的人同样有权免费再分发
-- **不能**把这个项目并进闭源商业产品
-- 必须保留版权声明与许可证声明，并随附 LICENSE 全文
-- 代码按"现状"提供，不提供任何担保
+- 你可以拿去用、改、发布、卖，甚至改成闭源的商业产品，都不用问我
+- 唯一的硬性要求：**保留上面这行版权声明和 MIT 许可声明**，不能删掉改成自己的名字
+- 代码按"现状"提供，出问题我不负责
 
-一句话对比：**MIT 是"随便用，留个名"；GPL 是"用了我的，你的修改也得开源"。**
+也就是说，许可证保护的是**署名**，不是"禁止复制"。别人仍然可以复制，只是必须带着你的名字。
 
 **适用范围：**
 
-GPL-3.0 覆盖**代码**（HTML / CSS / JavaScript / 数据结构）。`images/` 下的 6 张配图与 `videos/` 下的视频由 AI 工具生成、用于本课程实践展示，不随代码一并授权，需要使用时请自行确认来源与授权。
+MIT 只覆盖**代码**（HTML / CSS / JavaScript / 数据结构）。`images/` 下的 6 张配图与 `videos/` 下的视频由 AI 工具生成、用于本课程实践展示，不随代码一并授权给第三方商用，需要使用时请自行确认来源与授权。

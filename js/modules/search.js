@@ -1,6 +1,6 @@
 /**
  * search.js —— 首页站内检索
- * © 2026 Minecraft86837 · GPL-3.0 License
+ * © 2026 Minecraft86837 · MIT License
  *
  * 数据量只有二十首，直接在内存里用 filter 遍历即可，不需要任何索引结构。
  * 搜索范围：标题、作者、正文全部句子；另外可以叠加体裁筛选。

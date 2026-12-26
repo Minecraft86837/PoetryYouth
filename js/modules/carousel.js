@@ -1,6 +1,6 @@
 /**
  * carousel.js —— 首页轮播
- * © 2026 Minecraft86837 · GPL-3.0 License
+ * © 2026 Minecraft86837 · MIT License
  *
  * 幻灯内容不写死在 HTML 里，而是读 data/poems.js 的 SLIDES，
  * 这样以后加一张幻灯只需改数据，不动结构。

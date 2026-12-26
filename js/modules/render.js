@@ -1,6 +1,6 @@
 /**
  * render.js —— 把数据变成页面上看得见的节点
- * © 2026 Minecraft86837 · GPL-3.0 License
+ * © 2026 Minecraft86837 · MIT License
  *
  * 本文件负责三块渲染：
  *   1. 诗词卡片（首页精选、体裁页列表、搜索结果都复用它）
